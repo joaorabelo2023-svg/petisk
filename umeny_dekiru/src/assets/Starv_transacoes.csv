@@ -1,0 +1,9 @@
+NSU da transação;NSU da VAN;Valor bruto;Valor líquido;Data da transação;Estabelecimento;Código do lojista;Representante;Titular do cartão;Bandeira;Número do cartão;Nº de parcelas;Tipo da transação;Sit. Adquirente;Status da transação;Número de Serial;Whitelabel;Van
+3611970737;3,00051E+11;26,05;24,59;22/09/2025 03:28;52.147.013 NATHALIA ;547733;Marcelo Valentim;;MASTER;550004******4950;1;Crédito à Vista;Pendente;Confirmada;1494971101;B1Bank;phoebus
+3611969914;5,00093E+11;164,56;158,8;22/09/2025 03:27;52.147.013 NATHALIA ;547733;Marcelo Valentim;;MASTER;559537******5165;1;Débito;Pendente;Confirmada;1494971101;B1Bank;phoebus
+3611955069;3,00051E+11;40,9;38,61;22/09/2025 03:00;52.147.013 NATHALIA ;547733;Marcelo Valentim;;MASTER;545469******8360;1;Crédito à Vista;Pendente;Confirmada;1494971101;B1Bank;phoebus
+691;5,00093E+11;102,79;99,19;22/09/2025 01:46;52.147.013 NATHALIA ;547733;Marcelo Valentim;PAYWAVE/VISA;VISA;439267******0174;1;Débito;Pendente;Confirmada;1494971079;B1Bank;aditum
+690;5,00093E+11;241,67;233,21;22/09/2025 01:02;52.147.013 NATHALIA ;547733;Marcelo Valentim;;MASTER;550272******3143;1;Débito;Pendente;Confirmada;1494971079;B1Bank;aditum
+3611921547;4,00054E+11;32,9;31,75;22/09/2025 00:57;52.147.013 NATHALIA ;547733;Marcelo Valentim;GOMES/MARCOS E;VISA;418072******0020;1;Débito;Pendente;Confirmada;1494971101;B1Bank;phoebus
+689;3,00051E+11;172,93;163,25;22/09/2025 00:03;52.147.013 NATHALIA ;547733;Marcelo Valentim;;MASTER;529396******1751;1;Crédito A Vista;Pendente;Confirmada;1494971079;B1Bank;aditum
+688;3,00051E+11;137,17;132,37;22/09/2025 00:02;52.147.013 NATHALIA ;547733;Marcelo Valentim;;MASTER;679002******1740;1;Débito;Pendente;Confirmada;1494971079;B1Bank;aditum
